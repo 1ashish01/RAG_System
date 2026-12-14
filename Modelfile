@@ -1,0 +1,4 @@
+﻿FROM ./models/qwen2.5-1.5b-instruct-q4_k_m.gguf
+
+PARAMETER num_ctx 2048
+PARAMETER temperature 0.1

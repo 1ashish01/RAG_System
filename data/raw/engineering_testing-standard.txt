@@ -1,0 +1,20 @@
+Software Testing Standard
+=========================
+
+OVERVIEW
+This document describes the Software testing policy and operating guidance. The responsible owner is Quality Engineering.
+
+KEY INFORMATION
+New business logic must include automated unit tests.
+
+CONTROLS AND THRESHOLDS
+Pull requests must pass all required CI checks.
+
+PROCEDURE
+Teams combine unit, integration, and relevant regression tests.
+
+EXCEPTIONS
+Skipped tests require a documented reason and reviewer approval.
+
+GOVERNANCE
+The document owner reviews this guidance annually. Changes must be approved by the responsible department owner. This is fictional reference material created for RAG evaluation.

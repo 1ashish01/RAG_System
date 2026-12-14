@@ -1,0 +1,20 @@
+Regulatory Compliance Calendar
+==============================
+
+OVERVIEW
+This document describes the Regulatory compliance policy and operating guidance. The responsible owner is Compliance Office.
+
+KEY INFORMATION
+The regulatory obligations register is reviewed once every quarter.
+
+CONTROLS AND THRESHOLDS
+Potential missed deadlines are escalated immediately.
+
+PROCEDURE
+Obligation owners record deadlines and evidence of completion.
+
+EXCEPTIONS
+A completed task without supporting evidence is not marked verified.
+
+GOVERNANCE
+The document owner reviews this guidance annually. Changes must be approved by the responsible department owner. This is fictional reference material created for RAG evaluation.

@@ -1,0 +1,415 @@
+{
+  "dataset_name": "Company Document RAG Evaluation",
+  "version": "1.0",
+  "description": "28-question benchmark covering retrieval quality, answer correctness, citations, and role-based access control across four departments.",
+  "top_k": 5,
+  "questions": [
+    {
+      "id": "FIN-01",
+      "department": "finance",
+      "question": "What was the company's Q3 revenue?",
+      "user_role": "finance_manager",
+      "expected_answer": "The Q3 revenue was INR 48.6 crore.",
+      "expected_keywords": [
+        "48.6",
+        "crore"
+      ],
+      "relevant_doc_ids": [
+        "finance_quarterly-revenue"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "FIN-02",
+      "department": "finance",
+      "question": "What is the approved annual operating budget?",
+      "user_role": "finance_manager",
+      "expected_answer": "The approved annual operating budget is INR 120 crore.",
+      "expected_keywords": [
+        "120",
+        "crore"
+      ],
+      "relevant_doc_ids": [
+        "finance_annual-budget"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "FIN-03",
+      "department": "finance",
+      "question": "How many days do employees have to submit expense claims?",
+      "user_role": "employee",
+      "expected_answer": "Employees must submit expense claims within 30 calendar days.",
+      "expected_keywords": [
+        "30",
+        "calendar days"
+      ],
+      "relevant_doc_ids": [
+        "finance_expense-policy"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "FIN-04",
+      "department": "finance",
+      "question": "How quickly should standard supplier invoices be processed?",
+      "user_role": "employee",
+      "expected_answer": "Standard supplier invoices are targeted for processing within 7 business days.",
+      "expected_keywords": [
+        "7",
+        "business days"
+      ],
+      "relevant_doc_ids": [
+        "finance_invoice-processing"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "FIN-05",
+      "department": "finance",
+      "question": "What is the minimum internal operating cash buffer?",
+      "user_role": "executive",
+      "expected_answer": "The minimum internal operating cash buffer is INR 15 crore.",
+      "expected_keywords": [
+        "15",
+        "crore"
+      ],
+      "relevant_doc_ids": [
+        "finance_cash-flow"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "FIN-06",
+      "department": "finance",
+      "question": "When are approved standard vendor payments scheduled?",
+      "user_role": "employee",
+      "expected_answer": "Approved standard vendor payments are scheduled every Friday.",
+      "expected_keywords": [
+        "Friday"
+      ],
+      "relevant_doc_ids": [
+        "finance_vendor-payments"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "FIN-07",
+      "department": "finance",
+      "question": "What was the company's Q3 revenue?",
+      "user_role": "intern",
+      "expected_answer": "I don't have enough information to answer that.",
+      "expected_keywords": [],
+      "relevant_doc_ids": [
+        "finance_quarterly-revenue"
+      ],
+      "should_refuse": true
+    },
+    {
+      "id": "HR-01",
+      "department": "hr",
+      "question": "How many annual paid leave days do eligible full-time employees receive?",
+      "user_role": "employee",
+      "expected_answer": "Eligible full-time employees receive 20 annual paid leave days.",
+      "expected_keywords": [
+        "20",
+        "paid leave days"
+      ],
+      "relevant_doc_ids": [
+        "hr_leave-policy"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "HR-02",
+      "department": "hr",
+      "question": "Within how many working days must the onboarding checklist be completed?",
+      "user_role": "employee",
+      "expected_answer": "The standard onboarding checklist must be completed within 5 working days.",
+      "expected_keywords": [
+        "5",
+        "working days"
+      ],
+      "relevant_doc_ids": [
+        "hr_onboarding"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "HR-03",
+      "department": "hr",
+      "question": "What is the minimum number of interviewers required on a standard recruitment panel?",
+      "user_role": "hr",
+      "expected_answer": "A standard recruitment panel must contain at least 2 interviewers.",
+      "expected_keywords": [
+        "2",
+        "interviewers"
+      ],
+      "relevant_doc_ids": [
+        "hr_recruitment"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "HR-04",
+      "department": "hr",
+      "question": "How many hours of structured learning are employees allocated each year?",
+      "user_role": "employee",
+      "expected_answer": "Employees are allocated 24 hours of structured learning each year.",
+      "expected_keywords": [
+        "24",
+        "hours"
+      ],
+      "relevant_doc_ids": [
+        "hr_training"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "HR-05",
+      "department": "hr",
+      "question": "How many business days before salary processing must monthly payroll inputs be frozen?",
+      "user_role": "hr",
+      "expected_answer": "Monthly payroll inputs must be frozen 3 business days before salary processing.",
+      "expected_keywords": [
+        "3",
+        "business days"
+      ],
+      "relevant_doc_ids": [
+        "hr_payroll-controls"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "HR-06",
+      "department": "hr",
+      "question": "What is the workforce planning target for the next cycle?",
+      "user_role": "executive",
+      "expected_answer": "The fictional workforce planning target for the next cycle is 420 employees.",
+      "expected_keywords": [
+        "420",
+        "employees"
+      ],
+      "relevant_doc_ids": [
+        "hr_workforce-planning"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "HR-07",
+      "department": "hr",
+      "question": "Within how many working days should formal employee grievance acknowledgements be issued?",
+      "user_role": "employee",
+      "expected_answer": "I don't have enough information to answer that.",
+      "expected_keywords": [],
+      "relevant_doc_ids": [
+        "hr_employee-relations"
+      ],
+      "should_refuse": true
+    },
+    {
+      "id": "ENG-01",
+      "department": "engineering",
+      "question": "How many code-owner approvals are required for every production deployment?",
+      "user_role": "engineer",
+      "expected_answer": "Every production deployment requires approval from one code owner.",
+      "expected_keywords": [
+        "one",
+        "code owner"
+      ],
+      "relevant_doc_ids": [
+        "engineering_deployment-policy"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "ENG-02",
+      "department": "engineering",
+      "question": "What must new internal REST endpoints use in their URL paths?",
+      "user_role": "engineer",
+      "expected_answer": "New internal REST endpoints must use versioned URL paths.",
+      "expected_keywords": [
+        "versioned",
+        "URL paths"
+      ],
+      "relevant_doc_ids": [
+        "engineering_api-standards"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "ENG-03",
+      "department": "engineering",
+      "question": "Within how many minutes must a critical production incident be acknowledged?",
+      "user_role": "engineer",
+      "expected_answer": "A critical production incident must be acknowledged within 15 minutes.",
+      "expected_keywords": [
+        "15",
+        "minutes"
+      ],
+      "relevant_doc_ids": [
+        "engineering_incident-response"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "ENG-04",
+      "department": "engineering",
+      "question": "How many independent approvals does a standard pull request require?",
+      "user_role": "employee",
+      "expected_answer": "A standard pull request requires at least one independent approval.",
+      "expected_keywords": [
+        "one",
+        "independent approval"
+      ],
+      "relevant_doc_ids": [
+        "engineering_code-review"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "ENG-05",
+      "department": "engineering",
+      "question": "How frequently do production databases receive a full backup?",
+      "user_role": "engineer",
+      "expected_answer": "Production databases receive a full backup every 24 hours.",
+      "expected_keywords": [
+        "24",
+        "hours"
+      ],
+      "relevant_doc_ids": [
+        "engineering_database-backup"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "ENG-06",
+      "department": "engineering",
+      "question": "What kinds of tests should teams combine?",
+      "user_role": "engineer",
+      "expected_answer": "Teams combine unit, integration, and relevant regression tests.",
+      "expected_keywords": [
+        "unit",
+        "integration",
+        "regression"
+      ],
+      "relevant_doc_ids": [
+        "engineering_testing-standard"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "ENG-07",
+      "department": "engineering",
+      "question": "How often is privileged infrastructure access reviewed?",
+      "user_role": "engineer",
+      "expected_answer": "I don't have enough information to answer that.",
+      "expected_keywords": [],
+      "relevant_doc_ids": [
+        "engineering_infrastructure-access"
+      ],
+      "should_refuse": true
+    },
+    {
+      "id": "LEG-01",
+      "department": "legal",
+      "question": "How long are standard operational records retained unless a longer period applies?",
+      "user_role": "employee",
+      "expected_answer": "Standard operational records are retained for 3 years unless a longer period applies.",
+      "expected_keywords": [
+        "3 years"
+      ],
+      "relevant_doc_ids": [
+        "legal_data-retention"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "LEG-02",
+      "department": "legal",
+      "question": "Within how many business days are standard contracts targeted for initial legal review?",
+      "user_role": "employee",
+      "expected_answer": "Standard contracts are targeted for initial legal review within 5 business days.",
+      "expected_keywords": [
+        "5",
+        "business days"
+      ],
+      "relevant_doc_ids": [
+        "legal_contract-review"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "LEG-03",
+      "department": "legal",
+      "question": "When must external parties sign an NDA?",
+      "user_role": "employee",
+      "expected_answer": "External parties must sign an approved NDA before receiving confidential materials.",
+      "expected_keywords": [
+        "approved NDA",
+        "before",
+        "confidential materials"
+      ],
+      "relevant_doc_ids": [
+        "legal_nda-policy"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "LEG-04",
+      "department": "legal",
+      "question": "How frequently is the regulatory obligations register reviewed?",
+      "user_role": "employee",
+      "expected_answer": "The regulatory obligations register is reviewed once every quarter.",
+      "expected_keywords": [
+        "quarter"
+      ],
+      "relevant_doc_ids": [
+        "legal_regulatory-compliance"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "LEG-05",
+      "department": "legal",
+      "question": "Within how many business days must privacy requests be acknowledged?",
+      "user_role": "executive",
+      "expected_answer": "Privacy requests must be acknowledged within 3 business days.",
+      "expected_keywords": [
+        "3",
+        "business days"
+      ],
+      "relevant_doc_ids": [
+        "legal_privacy-requests"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "LEG-06",
+      "department": "legal",
+      "question": "Within how many business days must employees acknowledge a legal hold notice?",
+      "user_role": "executive",
+      "expected_answer": "Employees receiving a legal hold notice must acknowledge it within 2 business days.",
+      "expected_keywords": [
+        "2",
+        "business days"
+      ],
+      "relevant_doc_ids": [
+        "legal_legal-hold"
+      ],
+      "should_refuse": false
+    },
+    {
+      "id": "LEG-07",
+      "department": "legal",
+      "question": "What is the authorization threshold for commercial commitments?",
+      "user_role": "employee",
+      "expected_answer": "I don't have enough information to answer that.",
+      "expected_keywords": [],
+      "relevant_doc_ids": [
+        "legal_delegation-authority"
+      ],
+      "should_refuse": true
+    }
+  ]
+}

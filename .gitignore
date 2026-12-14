@@ -1,0 +1,46 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded machine learning models and caches
+models/*
+!models/.gitkeep
+models/.cache/
+
+# Local vector database and generated storage
+storage/*
+!storage/.gitkeep
+
+# Generated traces
+traces/*
+!traces/.gitkeep
+
+# Generated processed documents
+data/processed/*
+!data/processed/.gitkeep
+
+# Temporary local test files
+outside_test.txt
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary backup files
+*.bak

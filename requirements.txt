@@ -1,0 +1,12 @@
+﻿sentence-transformers
+chromadb
+rank-bm25
+pypdf
+python-docx
+python-dotenv
+pytest
+jupyter
+pandas
+matplotlib
+ollama
+reportlab

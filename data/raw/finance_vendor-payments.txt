@@ -1,0 +1,20 @@
+Vendor Payment Schedule
+=======================
+
+OVERVIEW
+This document describes the Vendor payment schedule policy and operating guidance. The responsible owner is Accounts Payable Team.
+
+KEY INFORMATION
+Approved standard vendor payments are scheduled every Friday.
+
+CONTROLS AND THRESHOLDS
+Payment changes above INR 10 lakh require finance manager approval.
+
+PROCEDURE
+The payment run is checked against the approved vendor register.
+
+EXCEPTIONS
+New vendor bank details must be independently verified.
+
+GOVERNANCE
+The document owner reviews this guidance annually. Changes must be approved by the responsible department owner. This is fictional reference material created for RAG evaluation.

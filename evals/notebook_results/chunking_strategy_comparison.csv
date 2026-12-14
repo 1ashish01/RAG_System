@@ -1,0 +1,3 @@
+strategy,mean_recall_at_5,mean_mrr
+Fixed-size + Hybrid,1.0,1.0
+Structure-aware + Hybrid,1.0,1.0

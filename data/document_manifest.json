@@ -1,0 +1,384 @@
+{
+    "documents": [
+        {
+            "doc_id": "finance_quarterly-revenue",
+            "title": "Quarterly Revenue Report",
+            "department": "finance",
+            "file_name": "finance_quarterly-revenue.md",
+            "sensitivity": "restricted",
+            "allowed_roles": [
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_annual-budget",
+            "title": "Annual Operating Budget",
+            "department": "finance",
+            "file_name": "finance_annual-budget.md",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_expense-policy",
+            "title": "Employee Expense Policy",
+            "department": "finance",
+            "file_name": "finance_expense-policy.md",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_invoice-processing",
+            "title": "Invoice Processing Procedure",
+            "department": "finance",
+            "file_name": "finance_invoice-processing.md",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_cash-flow",
+            "title": "Cash Flow Monitoring",
+            "department": "finance",
+            "file_name": "finance_cash-flow.md",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_vendor-payments",
+            "title": "Vendor Payment Schedule",
+            "department": "finance",
+            "file_name": "finance_vendor-payments.txt",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_financial-controls",
+            "title": "Financial Control Framework",
+            "department": "finance",
+            "file_name": "finance_financial-controls.pdf",
+            "sensitivity": "restricted",
+            "allowed_roles": [
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "finance_tax-calendar",
+            "title": "Tax Compliance Calendar",
+            "department": "finance",
+            "file_name": "finance_tax-calendar.docx",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_leave-policy",
+            "title": "Employee Leave Policy",
+            "department": "hr",
+            "file_name": "hr_leave-policy.md",
+            "sensitivity": "public",
+            "allowed_roles": [
+                "intern",
+                "employee",
+                "hr",
+                "engineer",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_onboarding",
+            "title": "Employee Onboarding Procedure",
+            "department": "hr",
+            "file_name": "hr_onboarding.md",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "hr",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_recruitment",
+            "title": "Recruitment and Selection Policy",
+            "department": "hr",
+            "file_name": "hr_recruitment.md",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "hr",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_training",
+            "title": "Employee Training Framework",
+            "department": "hr",
+            "file_name": "hr_training.md",
+            "sensitivity": "public",
+            "allowed_roles": [
+                "intern",
+                "employee",
+                "hr",
+                "engineer",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_payroll-controls",
+            "title": "Payroll Control Procedure",
+            "department": "hr",
+            "file_name": "hr_payroll-controls.md",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "hr",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_attendance",
+            "title": "Attendance Management Procedure",
+            "department": "hr",
+            "file_name": "hr_attendance.txt",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "hr",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_workforce-planning",
+            "title": "Workforce Planning Summary",
+            "department": "hr",
+            "file_name": "hr_workforce-planning.pdf",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "hr",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "hr_employee-relations",
+            "title": "Employee Relations Procedure",
+            "department": "hr",
+            "file_name": "hr_employee-relations.docx",
+            "sensitivity": "restricted",
+            "allowed_roles": [
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_deployment-policy",
+            "title": "Production Deployment Policy",
+            "department": "engineering",
+            "file_name": "engineering_deployment-policy.md",
+            "sensitivity": "public",
+            "allowed_roles": [
+                "intern",
+                "employee",
+                "hr",
+                "engineer",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_api-standards",
+            "title": "API Development Standards",
+            "department": "engineering",
+            "file_name": "engineering_api-standards.md",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "engineer",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_incident-response",
+            "title": "Engineering Incident Response",
+            "department": "engineering",
+            "file_name": "engineering_incident-response.md",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "engineer",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_code-review",
+            "title": "Code Review Guidelines",
+            "department": "engineering",
+            "file_name": "engineering_code-review.md",
+            "sensitivity": "public",
+            "allowed_roles": [
+                "intern",
+                "employee",
+                "hr",
+                "engineer",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_database-backup",
+            "title": "Database Backup and Recovery",
+            "department": "engineering",
+            "file_name": "engineering_database-backup.md",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "engineer",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_testing-standard",
+            "title": "Software Testing Standard",
+            "department": "engineering",
+            "file_name": "engineering_testing-standard.txt",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "engineer",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_infrastructure-access",
+            "title": "Infrastructure Access Procedure",
+            "department": "engineering",
+            "file_name": "engineering_infrastructure-access.pdf",
+            "sensitivity": "restricted",
+            "allowed_roles": [
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "engineering_service-monitoring",
+            "title": "Service Monitoring Standard",
+            "department": "engineering",
+            "file_name": "engineering_service-monitoring.docx",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "engineer",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_contract-review",
+            "title": "Contract Review Procedure",
+            "department": "legal",
+            "file_name": "legal_contract-review.md",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_data-retention",
+            "title": "Data Retention Policy",
+            "department": "legal",
+            "file_name": "legal_data-retention.md",
+            "sensitivity": "public",
+            "allowed_roles": [
+                "intern",
+                "employee",
+                "hr",
+                "engineer",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_privacy-requests",
+            "title": "Privacy Request Handling",
+            "department": "legal",
+            "file_name": "legal_privacy-requests.md",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_nda-policy",
+            "title": "Non-Disclosure Agreement Policy",
+            "department": "legal",
+            "file_name": "legal_nda-policy.md",
+            "sensitivity": "public",
+            "allowed_roles": [
+                "intern",
+                "employee",
+                "hr",
+                "engineer",
+                "finance_manager",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_litigation-register",
+            "title": "Litigation Management Procedure",
+            "department": "legal",
+            "file_name": "legal_litigation-register.md",
+            "sensitivity": "restricted",
+            "allowed_roles": [
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_regulatory-compliance",
+            "title": "Regulatory Compliance Calendar",
+            "department": "legal",
+            "file_name": "legal_regulatory-compliance.txt",
+            "sensitivity": "internal",
+            "allowed_roles": [
+                "employee",
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_legal-hold",
+            "title": "Legal Hold Procedure",
+            "department": "legal",
+            "file_name": "legal_legal-hold.pdf",
+            "sensitivity": "confidential",
+            "allowed_roles": [
+                "executive"
+            ]
+        },
+        {
+            "doc_id": "legal_delegation-authority",
+            "title": "Delegation of Authority Framework",
+            "department": "legal",
+            "file_name": "legal_delegation-authority.docx",
+            "sensitivity": "restricted",
+            "allowed_roles": [
+                "executive"
+            ]
+        }
+    ]
+}

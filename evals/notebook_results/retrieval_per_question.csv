@@ -1,0 +1,85 @@
+id,department,strategy,recall_at_5,mrr,should_refuse,retrieved_doc_ids,permission_leaks,retrieved_chunks
+FIN-01,finance,Semantic-only,1.0,1.0,False,"['finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue']",0,5
+FIN-02,finance,Semantic-only,1.0,1.0,False,"['finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget']",0,5
+FIN-03,finance,Semantic-only,1.0,1.0,False,"['finance_expense-policy', 'finance_expense-policy', 'hr_leave-policy', 'finance_expense-policy', 'hr_leave-policy']",0,5
+FIN-04,finance,Semantic-only,1.0,1.0,False,"['finance_invoice-processing', 'finance_invoice-processing', 'finance_invoice-processing', 'finance_invoice-processing', 'finance_vendor-payments']",0,5
+FIN-05,finance,Semantic-only,1.0,1.0,False,"['finance_cash-flow', 'finance_cash-flow', 'finance_cash-flow', 'finance_financial-controls', 'finance_cash-flow']",0,5
+FIN-06,finance,Semantic-only,1.0,1.0,False,"['finance_vendor-payments', 'finance_invoice-processing', 'legal_contract-review', 'legal_regulatory-compliance', 'finance_tax-calendar']",0,5
+FIN-07,finance,Semantic-only,,,True,"['legal_nda-policy', 'engineering_deployment-policy', 'legal_nda-policy', 'engineering_deployment-policy', 'legal_nda-policy']",0,5
+HR-01,hr,Semantic-only,1.0,1.0,False,"['hr_leave-policy', 'hr_leave-policy', 'hr_training', 'hr_leave-policy', 'hr_leave-policy']",0,5
+HR-02,hr,Semantic-only,1.0,1.0,False,"['hr_onboarding', 'hr_onboarding', 'hr_onboarding', 'hr_recruitment', 'hr_leave-policy']",0,5
+HR-03,hr,Semantic-only,1.0,1.0,False,"['hr_recruitment', 'hr_recruitment', 'hr_recruitment', 'hr_recruitment', 'hr_recruitment']",0,5
+HR-04,hr,Semantic-only,1.0,1.0,False,"['hr_training', 'hr_training', 'hr_training', 'hr_training', 'hr_leave-policy']",0,5
+HR-05,hr,Semantic-only,1.0,1.0,False,"['hr_payroll-controls', 'hr_payroll-controls', 'hr_payroll-controls', 'hr_payroll-controls', 'hr_leave-policy']",0,5
+HR-06,hr,Semantic-only,1.0,1.0,False,"['hr_workforce-planning', 'hr_recruitment', 'hr_recruitment', 'hr_recruitment', 'hr_training']",0,5
+HR-07,hr,Semantic-only,,,True,"['hr_leave-policy', 'finance_expense-policy', 'hr_leave-policy', 'hr_onboarding', 'hr_onboarding']",0,5
+ENG-01,engineering,Semantic-only,1.0,1.0,False,"['engineering_deployment-policy', 'engineering_deployment-policy', 'engineering_code-review', 'engineering_code-review', 'engineering_deployment-policy']",0,5
+ENG-02,engineering,Semantic-only,1.0,1.0,False,"['engineering_api-standards', 'engineering_api-standards', 'engineering_api-standards', 'engineering_api-standards', 'engineering_api-standards']",0,5
+ENG-03,engineering,Semantic-only,1.0,1.0,False,"['engineering_incident-response', 'engineering_incident-response', 'engineering_incident-response', 'engineering_incident-response', 'engineering_service-monitoring']",0,5
+ENG-04,engineering,Semantic-only,1.0,1.0,False,"['engineering_code-review', 'engineering_code-review', 'finance_invoice-processing', 'engineering_code-review', 'legal_nda-policy']",0,5
+ENG-05,engineering,Semantic-only,1.0,1.0,False,"['engineering_database-backup', 'engineering_database-backup', 'engineering_database-backup', 'engineering_database-backup', 'legal_data-retention']",0,5
+ENG-06,engineering,Semantic-only,1.0,1.0,False,"['engineering_testing-standard', 'engineering_code-review', 'engineering_api-standards', 'engineering_deployment-policy', 'engineering_database-backup']",0,5
+ENG-07,engineering,Semantic-only,,,True,"['legal_data-retention', 'legal_nda-policy', 'engineering_code-review', 'engineering_api-standards', 'engineering_database-backup']",0,5
+LEG-01,legal,Semantic-only,1.0,1.0,False,"['legal_data-retention', 'legal_data-retention', 'finance_tax-calendar', 'legal_data-retention', 'legal_data-retention']",0,5
+LEG-02,legal,Semantic-only,1.0,1.0,False,"['legal_contract-review', 'legal_contract-review', 'finance_vendor-payments', 'legal_contract-review', 'legal_contract-review']",0,5
+LEG-03,legal,Semantic-only,1.0,1.0,False,"['legal_nda-policy', 'legal_nda-policy', 'legal_nda-policy', 'legal_nda-policy', 'legal_contract-review']",0,5
+LEG-04,legal,Semantic-only,1.0,1.0,False,"['legal_regulatory-compliance', 'legal_contract-review', 'hr_recruitment', 'legal_data-retention', 'legal_nda-policy']",0,5
+LEG-05,legal,Semantic-only,1.0,1.0,False,"['legal_privacy-requests', 'legal_privacy-requests', 'legal_privacy-requests', 'legal_privacy-requests', 'legal_privacy-requests']",0,5
+LEG-06,legal,Semantic-only,1.0,1.0,False,"['legal_legal-hold', 'hr_employee-relations', 'hr_leave-policy', 'finance_expense-policy', 'legal_regulatory-compliance']",0,5
+LEG-07,legal,Semantic-only,,,True,"['legal_nda-policy', 'finance_expense-policy', 'legal_nda-policy', 'finance_invoice-processing', 'legal_nda-policy']",0,5
+FIN-01,finance,Keyword-only (BM25),1.0,1.0,False,"['finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue']",0,5
+FIN-02,finance,Keyword-only (BM25),1.0,1.0,False,"['finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget']",0,5
+FIN-03,finance,Keyword-only (BM25),1.0,1.0,False,"['finance_expense-policy', 'hr_leave-policy', 'finance_expense-policy', 'hr_leave-policy', 'hr_leave-policy']",0,5
+FIN-04,finance,Keyword-only (BM25),1.0,1.0,False,"['finance_invoice-processing', 'finance_invoice-processing', 'hr_onboarding', 'engineering_service-monitoring', 'finance_invoice-processing']",0,5
+FIN-05,finance,Keyword-only (BM25),1.0,1.0,False,"['finance_cash-flow', 'finance_cash-flow', 'finance_cash-flow', 'finance_cash-flow', 'engineering_api-standards']",0,5
+FIN-06,finance,Keyword-only (BM25),1.0,1.0,False,"['finance_vendor-payments', 'finance_tax-calendar', 'finance_invoice-processing', 'legal_contract-review', 'legal_data-retention']",0,5
+FIN-07,finance,Keyword-only (BM25),,,True,"['legal_nda-policy', 'hr_leave-policy', 'hr_leave-policy', 'engineering_deployment-policy', 'engineering_code-review']",0,5
+HR-01,hr,Keyword-only (BM25),1.0,1.0,False,"['hr_leave-policy', 'hr_leave-policy', 'hr_leave-policy', 'hr_leave-policy', 'finance_expense-policy']",0,5
+HR-02,hr,Keyword-only (BM25),1.0,1.0,False,"['hr_onboarding', 'finance_expense-policy', 'hr_onboarding', 'hr_leave-policy', 'finance_invoice-processing']",0,5
+HR-03,hr,Keyword-only (BM25),1.0,1.0,False,"['hr_recruitment', 'hr_recruitment', 'hr_recruitment', 'engineering_code-review', 'hr_onboarding']",0,5
+HR-04,hr,Keyword-only (BM25),1.0,1.0,False,"['hr_training', 'engineering_api-standards', 'hr_training', 'hr_training', 'hr_leave-policy']",0,5
+HR-05,hr,Keyword-only (BM25),1.0,1.0,False,"['hr_payroll-controls', 'hr_payroll-controls', 'hr_payroll-controls', 'hr_recruitment', 'hr_onboarding']",0,5
+HR-06,hr,Keyword-only (BM25),1.0,1.0,False,"['hr_workforce-planning', 'finance_annual-budget', 'finance_annual-budget', 'finance_tax-calendar', 'finance_tax-calendar']",0,5
+HR-07,hr,Keyword-only (BM25),,,True,"['hr_onboarding', 'finance_expense-policy', 'hr_leave-policy', 'finance_invoice-processing', 'legal_contract-review']",0,5
+ENG-01,engineering,Keyword-only (BM25),1.0,1.0,False,"['engineering_deployment-policy', 'engineering_code-review', 'engineering_deployment-policy', 'engineering_deployment-policy', 'engineering_deployment-policy']",0,5
+ENG-02,engineering,Keyword-only (BM25),1.0,1.0,False,"['engineering_api-standards', 'engineering_code-review', 'engineering_api-standards', 'engineering_testing-standard', 'engineering_service-monitoring']",0,5
+ENG-03,engineering,Keyword-only (BM25),1.0,1.0,False,"['engineering_incident-response', 'engineering_incident-response', 'engineering_incident-response', 'engineering_deployment-policy', 'engineering_deployment-policy']",0,5
+ENG-04,engineering,Keyword-only (BM25),1.0,1.0,False,"['engineering_code-review', 'engineering_code-review', 'finance_invoice-processing', 'legal_nda-policy', 'finance_tax-calendar']",0,5
+ENG-05,engineering,Keyword-only (BM25),1.0,1.0,False,"['engineering_database-backup', 'hr_leave-policy', 'engineering_deployment-policy', 'engineering_deployment-policy', 'engineering_incident-response']",0,5
+ENG-06,engineering,Keyword-only (BM25),1.0,1.0,False,"['engineering_testing-standard', 'hr_training', 'engineering_deployment-policy', 'engineering_api-standards', 'engineering_database-backup']",0,5
+ENG-07,engineering,Keyword-only (BM25),,,True,"['hr_training', 'engineering_service-monitoring', 'legal_data-retention', 'engineering_database-backup', 'engineering_database-backup']",0,5
+LEG-01,legal,Keyword-only (BM25),1.0,1.0,False,"['legal_data-retention', 'finance_tax-calendar', 'finance_tax-calendar', 'engineering_service-monitoring', 'engineering_code-review']",0,5
+LEG-02,legal,Keyword-only (BM25),1.0,1.0,False,"['legal_contract-review', 'finance_invoice-processing', 'legal_contract-review', 'hr_onboarding', 'finance_tax-calendar']",0,5
+LEG-03,legal,Keyword-only (BM25),1.0,1.0,False,"['legal_nda-policy', 'legal_nda-policy', 'finance_expense-policy', 'engineering_api-standards', 'legal_nda-policy']",0,5
+LEG-04,legal,Keyword-only (BM25),1.0,1.0,False,"['legal_regulatory-compliance', 'hr_training', 'engineering_service-monitoring', 'legal_data-retention', 'hr_recruitment']",0,5
+LEG-05,legal,Keyword-only (BM25),1.0,1.0,False,"['legal_privacy-requests', 'engineering_incident-response', 'legal_privacy-requests', 'legal_privacy-requests', 'finance_invoice-processing']",0,5
+LEG-06,legal,Keyword-only (BM25),1.0,1.0,False,"['legal_legal-hold', 'legal_contract-review', 'finance_expense-policy', 'legal_privacy-requests', 'finance_invoice-processing']",0,5
+LEG-07,legal,Keyword-only (BM25),,,True,"['legal_contract-review', 'legal_nda-policy', 'finance_tax-calendar', 'finance_tax-calendar', 'engineering_service-monitoring']",0,5
+FIN-01,finance,Hybrid (RRF),1.0,1.0,False,"['finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue', 'finance_quarterly-revenue']",0,5
+FIN-02,finance,Hybrid (RRF),1.0,1.0,False,"['finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget', 'finance_annual-budget']",0,5
+FIN-03,finance,Hybrid (RRF),1.0,1.0,False,"['finance_expense-policy', 'finance_expense-policy', 'hr_leave-policy', 'hr_leave-policy', 'hr_leave-policy']",0,5
+FIN-04,finance,Hybrid (RRF),1.0,1.0,False,"['finance_invoice-processing', 'finance_invoice-processing', 'finance_invoice-processing', 'finance_invoice-processing', 'hr_onboarding']",0,5
+FIN-05,finance,Hybrid (RRF),1.0,1.0,False,"['finance_cash-flow', 'finance_cash-flow', 'finance_cash-flow', 'finance_financial-controls', 'finance_cash-flow']",0,5
+FIN-06,finance,Hybrid (RRF),1.0,1.0,False,"['finance_vendor-payments', 'finance_invoice-processing', 'legal_contract-review', 'finance_tax-calendar', 'legal_regulatory-compliance']",0,5
+FIN-07,finance,Hybrid (RRF),,,True,"['legal_nda-policy', 'engineering_deployment-policy', 'legal_nda-policy', 'engineering_deployment-policy', 'hr_leave-policy']",0,5
+HR-01,hr,Hybrid (RRF),1.0,1.0,False,"['hr_leave-policy', 'hr_leave-policy', 'hr_leave-policy', 'hr_leave-policy', 'hr_training']",0,5
+HR-02,hr,Hybrid (RRF),1.0,1.0,False,"['hr_onboarding', 'hr_onboarding', 'hr_leave-policy', 'finance_expense-policy', 'hr_onboarding']",0,5
+HR-03,hr,Hybrid (RRF),1.0,1.0,False,"['hr_recruitment', 'hr_recruitment', 'hr_recruitment', 'hr_recruitment', 'engineering_code-review']",0,5
+HR-04,hr,Hybrid (RRF),1.0,1.0,False,"['hr_training', 'hr_training', 'hr_training', 'engineering_api-standards', 'hr_training']",0,5
+HR-05,hr,Hybrid (RRF),1.0,1.0,False,"['hr_payroll-controls', 'hr_payroll-controls', 'hr_payroll-controls', 'hr_payroll-controls', 'hr_recruitment']",0,5
+HR-06,hr,Hybrid (RRF),1.0,1.0,False,"['hr_workforce-planning', 'hr_recruitment', 'finance_annual-budget', 'hr_recruitment', 'finance_annual-budget']",0,5
+HR-07,hr,Hybrid (RRF),,,True,"['finance_expense-policy', 'hr_onboarding', 'hr_leave-policy', 'hr_leave-policy', 'hr_onboarding']",0,5
+ENG-01,engineering,Hybrid (RRF),1.0,1.0,False,"['engineering_deployment-policy', 'engineering_deployment-policy', 'engineering_code-review', 'engineering_code-review', 'engineering_code-review']",0,5
+ENG-02,engineering,Hybrid (RRF),1.0,1.0,False,"['engineering_api-standards', 'engineering_api-standards', 'engineering_code-review', 'engineering_api-standards', 'engineering_api-standards']",0,5
+ENG-03,engineering,Hybrid (RRF),1.0,1.0,False,"['engineering_incident-response', 'engineering_incident-response', 'engineering_incident-response', 'engineering_incident-response', 'engineering_incident-response']",0,5
+ENG-04,engineering,Hybrid (RRF),1.0,1.0,False,"['engineering_code-review', 'engineering_code-review', 'finance_invoice-processing', 'engineering_code-review', 'legal_nda-policy']",0,5
+ENG-05,engineering,Hybrid (RRF),1.0,1.0,False,"['engineering_database-backup', 'engineering_database-backup', 'hr_leave-policy', 'engineering_database-backup', 'engineering_deployment-policy']",0,5
+ENG-06,engineering,Hybrid (RRF),1.0,1.0,False,"['engineering_testing-standard', 'engineering_api-standards', 'engineering_deployment-policy', 'engineering_database-backup', 'engineering_code-review']",0,5
+ENG-07,engineering,Hybrid (RRF),,,True,"['legal_data-retention', 'hr_training', 'legal_nda-policy', 'engineering_service-monitoring', 'engineering_code-review']",0,5
+LEG-01,legal,Hybrid (RRF),1.0,1.0,False,"['legal_data-retention', 'finance_tax-calendar', 'legal_data-retention', 'finance_tax-calendar', 'legal_data-retention']",0,5
+LEG-02,legal,Hybrid (RRF),1.0,1.0,False,"['legal_contract-review', 'legal_contract-review', 'legal_contract-review', 'finance_invoice-processing', 'finance_vendor-payments']",0,5
+LEG-03,legal,Hybrid (RRF),1.0,1.0,False,"['legal_nda-policy', 'legal_nda-policy', 'legal_nda-policy', 'finance_expense-policy', 'legal_nda-policy']",0,5
+LEG-04,legal,Hybrid (RRF),1.0,1.0,False,"['legal_regulatory-compliance', 'hr_recruitment', 'legal_data-retention', 'legal_contract-review', 'hr_training']",0,5
+LEG-05,legal,Hybrid (RRF),1.0,1.0,False,"['legal_privacy-requests', 'legal_privacy-requests', 'legal_privacy-requests', 'engineering_incident-response', 'legal_privacy-requests']",0,5
+LEG-06,legal,Hybrid (RRF),1.0,1.0,False,"['legal_legal-hold', 'finance_expense-policy', 'hr_employee-relations', 'legal_contract-review', 'hr_leave-policy']",0,5
+LEG-07,legal,Hybrid (RRF),,,True,"['legal_nda-policy', 'legal_nda-policy', 'legal_contract-review', 'finance_expense-policy', 'legal_nda-policy']",0,5

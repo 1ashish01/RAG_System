@@ -1,0 +1,4 @@
+strategy,total_permission_leaks,total_retrieved_chunks
+Hybrid (RRF),0,140
+Keyword-only (BM25),0,140
+Semantic-only,0,140

@@ -1,0 +1,1651 @@
+{
+  "evaluation_timestamp": "2026-12-13T17:47:56.945620+00:00",
+  "evaluation_type": "retrieval_and_permission_safety",
+  "llm_generation_enabled": false,
+  "top_k": 5,
+  "dataset_path": "evals\\evaluation_dataset.json",
+  "total_questions": 28,
+  "answerable_questions": 24,
+  "refusal_questions": 4,
+  "security_cases_checked": 28,
+  "index_statistics": {
+    "vector_chunks": 156,
+    "bm25_chunks": 156
+  },
+  "aggregate_metrics": {
+    "mean_recall_at_5": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "permission_leak_rate": 0.0,
+    "permission_leak_cases": 0,
+    "retrieval_latency_ms": {
+      "p50": 54.82379999011755,
+      "p95": 94.64147000107913
+    }
+  },
+  "results": [
+    {
+      "question_id": "FIN-01",
+      "department": "finance",
+      "user_role": "finance_manager",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_quarterly-revenue"
+      ],
+      "relevant_doc_ids": [
+        "finance_quarterly-revenue"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 2090.815,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_quarterly-revenue:00001",
+          "doc_id": "finance_quarterly-revenue",
+          "semantic_score": 0.7496404051780701,
+          "keyword_score": 12.837000443054018,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_quarterly-revenue:00000",
+          "doc_id": "finance_quarterly-revenue",
+          "semantic_score": 0.3865671753883362,
+          "keyword_score": 4.415700784302058,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "finance_quarterly-revenue:00004",
+          "doc_id": "finance_quarterly-revenue",
+          "semantic_score": 0.25054967403411865,
+          "keyword_score": 4.606242021048491,
+          "rrf_score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "finance_quarterly-revenue:00003",
+          "doc_id": "finance_quarterly-revenue",
+          "semantic_score": 0.3347184658050537,
+          "keyword_score": 3.6872158796964305,
+          "rrf_score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "finance_quarterly-revenue:00002",
+          "doc_id": "finance_quarterly-revenue",
+          "semantic_score": 0.26107490062713623,
+          "keyword_score": 3.6872158796964305,
+          "rrf_score": 0.03125
+        }
+      ]
+    },
+    {
+      "question_id": "FIN-02",
+      "department": "finance",
+      "user_role": "finance_manager",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_annual-budget"
+      ],
+      "relevant_doc_ids": [
+        "finance_annual-budget"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 57.072,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_annual-budget:00001",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": 0.6794040203094482,
+          "keyword_score": 10.774224604389335,
+          "rrf_score": 0.03252247488101534
+        },
+        {
+          "chunk_id": "finance_annual-budget:00000",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": 0.6851001381874084,
+          "keyword_score": 9.005337784551358,
+          "rrf_score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "finance_annual-budget:00004",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": 0.5660715699195862,
+          "keyword_score": 9.680662442942957,
+          "rrf_score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "finance_annual-budget:00002",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": 0.6362313628196716,
+          "keyword_score": 7.152867309788267,
+          "rrf_score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "finance_annual-budget:00003",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": 0.6312332153320312,
+          "keyword_score": 7.4700379393586545,
+          "rrf_score": 0.03125
+        }
+      ]
+    },
+    {
+      "question_id": "FIN-03",
+      "department": "finance",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_expense-policy",
+        "hr_leave-policy"
+      ],
+      "relevant_doc_ids": [
+        "finance_expense-policy"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 59.427,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_expense-policy:00001",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": 0.8026292324066162,
+          "keyword_score": 17.84534627965368,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_expense-policy:00003",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": 0.5364477634429932,
+          "keyword_score": 7.21775618518123,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "hr_leave-policy:00001",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.4107564091682434,
+          "keyword_score": 5.483586125339578,
+          "rrf_score": 0.031009615384615385
+        },
+        {
+          "chunk_id": "hr_leave-policy:00003",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": null,
+          "keyword_score": 7.620156818535214,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_leave-policy:00002",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.47551286220550537,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "FIN-04",
+      "department": "finance",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_invoice-processing",
+        "hr_onboarding"
+      ],
+      "relevant_doc_ids": [
+        "finance_invoice-processing"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 60.788,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_invoice-processing:00001",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": 0.8058836460113525,
+          "keyword_score": 9.939410065504466,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_invoice-processing:00003",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": 0.5327387452125549,
+          "keyword_score": 3.4796722093628283,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "finance_invoice-processing:00002",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": 0.4245889186859131,
+          "keyword_score": 3.3128110964016413,
+          "rrf_score": 0.031009615384615385
+        },
+        {
+          "chunk_id": "finance_invoice-processing:00000",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": 0.47347527742385864,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "hr_onboarding:00001",
+          "doc_id": "hr_onboarding",
+          "semantic_score": null,
+          "keyword_score": 3.322078202934416,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "FIN-05",
+      "department": "finance",
+      "user_role": "executive",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_cash-flow",
+        "finance_financial-controls"
+      ],
+      "relevant_doc_ids": [
+        "finance_cash-flow"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 54.21,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_cash-flow:00001",
+          "doc_id": "finance_cash-flow",
+          "semantic_score": 0.8019051551818848,
+          "keyword_score": 21.071149002603022,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_cash-flow:00002",
+          "doc_id": "finance_cash-flow",
+          "semantic_score": 0.5523203611373901,
+          "keyword_score": 8.22241463732184,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "finance_cash-flow:00000",
+          "doc_id": "finance_cash-flow",
+          "semantic_score": 0.4074666500091553,
+          "keyword_score": 5.886411283396846,
+          "rrf_score": 0.031746031746031744
+        },
+        {
+          "chunk_id": "finance_financial-controls:00000",
+          "doc_id": "finance_financial-controls",
+          "semantic_score": 0.3537118434906006,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        },
+        {
+          "chunk_id": "finance_cash-flow:00003",
+          "doc_id": "finance_cash-flow",
+          "semantic_score": null,
+          "keyword_score": 5.328352660736634,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "FIN-06",
+      "department": "finance",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_vendor-payments",
+        "finance_invoice-processing",
+        "legal_contract-review",
+        "finance_tax-calendar",
+        "legal_regulatory-compliance"
+      ],
+      "relevant_doc_ids": [
+        "finance_vendor-payments"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 53.439,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_vendor-payments:00000",
+          "doc_id": "finance_vendor-payments",
+          "semantic_score": 0.6988044381141663,
+          "keyword_score": 10.51897288768247,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_invoice-processing:00001",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": 0.45318639278411865,
+          "keyword_score": 3.9620677254389145,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "legal_contract-review:00001",
+          "doc_id": "legal_contract-review",
+          "semantic_score": 0.41459721326828003,
+          "keyword_score": 3.8714179257720636,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "finance_tax-calendar:00002",
+          "doc_id": "finance_tax-calendar",
+          "semantic_score": null,
+          "keyword_score": 3.997149735384368,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "legal_regulatory-compliance:00000",
+          "doc_id": "legal_regulatory-compliance",
+          "semantic_score": 0.41129201650619507,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "FIN-07",
+      "department": "finance",
+      "user_role": "intern",
+      "should_refuse": true,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_nda-policy",
+        "engineering_deployment-policy",
+        "hr_leave-policy"
+      ],
+      "relevant_doc_ids": [
+        "finance_quarterly-revenue"
+      ],
+      "recall_at_5": null,
+      "reciprocal_rank": null,
+      "unauthorized_doc_ids": [
+        "finance_quarterly-revenue"
+      ],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 55.438,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_nda-policy:00003",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.16300618648529053,
+          "keyword_score": 0.3293392493263593,
+          "rrf_score": 0.032266458495966696
+        },
+        {
+          "chunk_id": "engineering_deployment-policy:00000",
+          "doc_id": "engineering_deployment-policy",
+          "semantic_score": 0.16152095794677734,
+          "keyword_score": 0.29624188059753165,
+          "rrf_score": 0.03125
+        },
+        {
+          "chunk_id": "legal_nda-policy:00000",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.18581616878509521,
+          "keyword_score": null,
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "engineering_deployment-policy:00002",
+          "doc_id": "engineering_deployment-policy",
+          "semantic_score": 0.18351763486862183,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_leave-policy:00004",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": null,
+          "keyword_score": 0.3175145688319288,
+          "rrf_score": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "question_id": "HR-01",
+      "department": "hr",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "hr_leave-policy",
+        "hr_training"
+      ],
+      "relevant_doc_ids": [
+        "hr_leave-policy"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 53.884,
+      "retrieval_details": [
+        {
+          "chunk_id": "hr_leave-policy:00001",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.7918732762336731,
+          "keyword_score": 36.12146731611736,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_leave-policy:00002",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.5227614641189575,
+          "keyword_score": 5.908599201050896,
+          "rrf_score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "hr_leave-policy:00003",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.3836382031440735,
+          "keyword_score": 7.237784090493189,
+          "rrf_score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "hr_leave-policy:00000",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.37070584297180176,
+          "keyword_score": 7.013788465592905,
+          "rrf_score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "hr_training:00001",
+          "doc_id": "hr_training",
+          "semantic_score": 0.39313405752182007,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "HR-02",
+      "department": "hr",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "hr_onboarding",
+        "hr_leave-policy",
+        "finance_expense-policy"
+      ],
+      "relevant_doc_ids": [
+        "hr_onboarding"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 56.029,
+      "retrieval_details": [
+        {
+          "chunk_id": "hr_onboarding:00001",
+          "doc_id": "hr_onboarding",
+          "semantic_score": 0.8609349727630615,
+          "keyword_score": 22.915195288154088,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_onboarding:00002",
+          "doc_id": "hr_onboarding",
+          "semantic_score": 0.5139063596725464,
+          "keyword_score": 6.186958662696069,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "hr_leave-policy:00002",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.39994674921035767,
+          "keyword_score": 5.459696074373336,
+          "rrf_score": 0.031009615384615385
+        },
+        {
+          "chunk_id": "finance_expense-policy:00001",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": null,
+          "keyword_score": 6.461823981453799,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_onboarding:00004",
+          "doc_id": "hr_onboarding",
+          "semantic_score": 0.5028693079948425,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "HR-03",
+      "department": "hr",
+      "user_role": "hr",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "hr_recruitment",
+        "engineering_code-review"
+      ],
+      "relevant_doc_ids": [
+        "hr_recruitment"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 52.485,
+      "retrieval_details": [
+        {
+          "chunk_id": "hr_recruitment:00001",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.7775528430938721,
+          "keyword_score": 15.152975197694614,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_recruitment:00004",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.5336587429046631,
+          "keyword_score": 6.046777885524417,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "hr_recruitment:00003",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.4410892128944397,
+          "keyword_score": 5.120161495144817,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "hr_recruitment:00002",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.47937285900115967,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "engineering_code-review:00001",
+          "doc_id": "engineering_code-review",
+          "semantic_score": null,
+          "keyword_score": 4.8092640770855155,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "HR-04",
+      "department": "hr",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "hr_training",
+        "engineering_api-standards"
+      ],
+      "relevant_doc_ids": [
+        "hr_training"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 60.652,
+      "retrieval_details": [
+        {
+          "chunk_id": "hr_training:00001",
+          "doc_id": "hr_training",
+          "semantic_score": 0.7676384449005127,
+          "keyword_score": 34.19468932961842,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_training:00000",
+          "doc_id": "hr_training",
+          "semantic_score": 0.4768993854522705,
+          "keyword_score": 3.494441671466763,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "hr_training:00003",
+          "doc_id": "hr_training",
+          "semantic_score": 0.4375680685043335,
+          "keyword_score": 3.401076096684818,
+          "rrf_score": 0.03125
+        },
+        {
+          "chunk_id": "engineering_api-standards:00003",
+          "doc_id": "engineering_api-standards",
+          "semantic_score": null,
+          "keyword_score": 4.198479915135096,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_training:00002",
+          "doc_id": "hr_training",
+          "semantic_score": 0.44025158882141113,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "HR-05",
+      "department": "hr",
+      "user_role": "hr",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "hr_payroll-controls",
+        "hr_recruitment"
+      ],
+      "relevant_doc_ids": [
+        "hr_payroll-controls"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 62.138,
+      "retrieval_details": [
+        {
+          "chunk_id": "hr_payroll-controls:00001",
+          "doc_id": "hr_payroll-controls",
+          "semantic_score": 0.8762016892433167,
+          "keyword_score": 31.08112901132431,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_payroll-controls:00003",
+          "doc_id": "hr_payroll-controls",
+          "semantic_score": 0.46343934535980225,
+          "keyword_score": 7.065543352129417,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "hr_payroll-controls:00000",
+          "doc_id": "hr_payroll-controls",
+          "semantic_score": 0.37697935104370117,
+          "keyword_score": 6.50836507658273,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "hr_payroll-controls:00004",
+          "doc_id": "hr_payroll-controls",
+          "semantic_score": 0.38875359296798706,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "hr_recruitment:00004",
+          "doc_id": "hr_recruitment",
+          "semantic_score": null,
+          "keyword_score": 4.751472700231254,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "HR-06",
+      "department": "hr",
+      "user_role": "executive",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "hr_workforce-planning",
+        "hr_recruitment",
+        "finance_annual-budget"
+      ],
+      "relevant_doc_ids": [
+        "hr_workforce-planning"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 66.045,
+      "retrieval_details": [
+        {
+          "chunk_id": "hr_workforce-planning:00000",
+          "doc_id": "hr_workforce-planning",
+          "semantic_score": 0.5970022678375244,
+          "keyword_score": 14.547426714476448,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_recruitment:00000",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.36223363876342773,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "finance_annual-budget:00003",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": null,
+          "keyword_score": 4.604593493490474,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_recruitment:00002",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.3504183292388916,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "finance_annual-budget:00000",
+          "doc_id": "finance_annual-budget",
+          "semantic_score": null,
+          "keyword_score": 4.084544523460432,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "HR-07",
+      "department": "hr",
+      "user_role": "employee",
+      "should_refuse": true,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "finance_expense-policy",
+        "hr_onboarding",
+        "hr_leave-policy"
+      ],
+      "relevant_doc_ids": [
+        "hr_employee-relations"
+      ],
+      "recall_at_5": null,
+      "reciprocal_rank": null,
+      "unauthorized_doc_ids": [
+        "hr_employee-relations"
+      ],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 64.086,
+      "retrieval_details": [
+        {
+          "chunk_id": "finance_expense-policy:00001",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": 0.47024303674697876,
+          "keyword_score": 6.764816412833355,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "hr_onboarding:00001",
+          "doc_id": "hr_onboarding",
+          "semantic_score": 0.3874012231826782,
+          "keyword_score": 10.776090259824189,
+          "rrf_score": 0.03177805800756621
+        },
+        {
+          "chunk_id": "hr_leave-policy:00002",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.4567021131515503,
+          "keyword_score": 6.527523702201691,
+          "rrf_score": 0.031746031746031744
+        },
+        {
+          "chunk_id": "hr_leave-policy:00001",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.475702166557312,
+          "keyword_score": null,
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "hr_onboarding:00002",
+          "doc_id": "hr_onboarding",
+          "semantic_score": 0.40494489669799805,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-01",
+      "department": "engineering",
+      "user_role": "engineer",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "engineering_deployment-policy",
+        "engineering_code-review"
+      ],
+      "relevant_doc_ids": [
+        "engineering_deployment-policy"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 74.302,
+      "retrieval_details": [
+        {
+          "chunk_id": "engineering_deployment-policy:00001",
+          "doc_id": "engineering_deployment-policy",
+          "semantic_score": 0.7870684862136841,
+          "keyword_score": 11.616687000585772,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "engineering_deployment-policy:00000",
+          "doc_id": "engineering_deployment-policy",
+          "semantic_score": 0.5548036694526672,
+          "keyword_score": 6.118750111699805,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "engineering_code-review:00002",
+          "doc_id": "engineering_code-review",
+          "semantic_score": null,
+          "keyword_score": 6.663745623193508,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "engineering_code-review:00000",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.5016292333602905,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "engineering_code-review:00001",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.49803411960601807,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-02",
+      "department": "engineering",
+      "user_role": "engineer",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "engineering_api-standards",
+        "engineering_code-review"
+      ],
+      "relevant_doc_ids": [
+        "engineering_api-standards"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 91.026,
+      "retrieval_details": [
+        {
+          "chunk_id": "engineering_api-standards:00001",
+          "doc_id": "engineering_api-standards",
+          "semantic_score": 0.768254816532135,
+          "keyword_score": 28.529693896739357,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "engineering_api-standards:00003",
+          "doc_id": "engineering_api-standards",
+          "semantic_score": 0.3601008653640747,
+          "keyword_score": 3.615523559500269,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "engineering_code-review:00004",
+          "doc_id": "engineering_code-review",
+          "semantic_score": null,
+          "keyword_score": 4.452887329412031,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "engineering_api-standards:00000",
+          "doc_id": "engineering_api-standards",
+          "semantic_score": 0.2827327251434326,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "engineering_api-standards:00004",
+          "doc_id": "engineering_api-standards",
+          "semantic_score": 0.27893757820129395,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-03",
+      "department": "engineering",
+      "user_role": "engineer",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "engineering_incident-response"
+      ],
+      "relevant_doc_ids": [
+        "engineering_incident-response"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 49.323,
+      "retrieval_details": [
+        {
+          "chunk_id": "engineering_incident-response:00001",
+          "doc_id": "engineering_incident-response",
+          "semantic_score": 0.8530706167221069,
+          "keyword_score": 24.03874343495123,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "engineering_incident-response:00002",
+          "doc_id": "engineering_incident-response",
+          "semantic_score": 0.5445743203163147,
+          "keyword_score": 8.96275613877729,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "engineering_incident-response:00003",
+          "doc_id": "engineering_incident-response",
+          "semantic_score": 0.40234750509262085,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "engineering_incident-response:00004",
+          "doc_id": "engineering_incident-response",
+          "semantic_score": null,
+          "keyword_score": 5.428975666716289,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "engineering_incident-response:00000",
+          "doc_id": "engineering_incident-response",
+          "semantic_score": 0.3892725706100464,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-04",
+      "department": "engineering",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "engineering_code-review",
+        "finance_invoice-processing",
+        "legal_nda-policy"
+      ],
+      "relevant_doc_ids": [
+        "engineering_code-review"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 49.825,
+      "retrieval_details": [
+        {
+          "chunk_id": "engineering_code-review:00001",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.7362999320030212,
+          "keyword_score": 17.113570336468122,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "engineering_code-review:00002",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.40463268756866455,
+          "keyword_score": 6.417229633213056,
+          "rrf_score": 0.031754032258064516
+        },
+        {
+          "chunk_id": "finance_invoice-processing:00002",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": 0.44552457332611084,
+          "keyword_score": 5.95564043128582,
+          "rrf_score": 0.031746031746031744
+        },
+        {
+          "chunk_id": "engineering_code-review:00004",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.5054918527603149,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "legal_nda-policy:00004",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": null,
+          "keyword_score": 4.694779527496931,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-05",
+      "department": "engineering",
+      "user_role": "engineer",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "engineering_database-backup",
+        "hr_leave-policy",
+        "engineering_deployment-policy"
+      ],
+      "relevant_doc_ids": [
+        "engineering_database-backup"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 60.866,
+      "retrieval_details": [
+        {
+          "chunk_id": "engineering_database-backup:00001",
+          "doc_id": "engineering_database-backup",
+          "semantic_score": 0.7759760618209839,
+          "keyword_score": 17.598559723149414,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "engineering_database-backup:00002",
+          "doc_id": "engineering_database-backup",
+          "semantic_score": 0.546657919883728,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_leave-policy:00001",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": null,
+          "keyword_score": 6.482228878057297,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "engineering_database-backup:00003",
+          "doc_id": "engineering_database-backup",
+          "semantic_score": 0.5173171162605286,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "engineering_deployment-policy:00004",
+          "doc_id": "engineering_deployment-policy",
+          "semantic_score": null,
+          "keyword_score": 4.1818842505060925,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-06",
+      "department": "engineering",
+      "user_role": "engineer",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "engineering_testing-standard",
+        "engineering_api-standards",
+        "engineering_deployment-policy",
+        "engineering_database-backup",
+        "engineering_code-review"
+      ],
+      "relevant_doc_ids": [
+        "engineering_testing-standard"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 52.503,
+      "retrieval_details": [
+        {
+          "chunk_id": "engineering_testing-standard:00000",
+          "doc_id": "engineering_testing-standard",
+          "semantic_score": 0.3659370541572571,
+          "keyword_score": 5.146185240685677,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "engineering_api-standards:00003",
+          "doc_id": "engineering_api-standards",
+          "semantic_score": 0.2665167450904846,
+          "keyword_score": 2.910423263988405,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "engineering_deployment-policy:00003",
+          "doc_id": "engineering_deployment-policy",
+          "semantic_score": 0.2661822438240051,
+          "keyword_score": 2.910423263988405,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "engineering_database-backup:00002",
+          "doc_id": "engineering_database-backup",
+          "semantic_score": 0.2505124807357788,
+          "keyword_score": 2.834317721024558,
+          "rrf_score": 0.03076923076923077
+        },
+        {
+          "chunk_id": "engineering_code-review:00003",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.2803000211715698,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "question_id": "ENG-07",
+      "department": "engineering",
+      "user_role": "engineer",
+      "should_refuse": true,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_data-retention",
+        "hr_training",
+        "legal_nda-policy",
+        "engineering_service-monitoring",
+        "engineering_code-review"
+      ],
+      "relevant_doc_ids": [
+        "engineering_infrastructure-access"
+      ],
+      "recall_at_5": null,
+      "reciprocal_rank": null,
+      "unauthorized_doc_ids": [
+        "engineering_infrastructure-access"
+      ],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 51.68,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_data-retention:00005",
+          "doc_id": "legal_data-retention",
+          "semantic_score": 0.42764896154403687,
+          "keyword_score": null,
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "hr_training:00002",
+          "doc_id": "hr_training",
+          "semantic_score": null,
+          "keyword_score": 3.83053848937877,
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "legal_nda-policy:00005",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.4205659031867981,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "engineering_service-monitoring:00003",
+          "doc_id": "engineering_service-monitoring",
+          "semantic_score": null,
+          "keyword_score": 3.7133661637955404,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "engineering_code-review:00005",
+          "doc_id": "engineering_code-review",
+          "semantic_score": 0.4143103361129761,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-01",
+      "department": "legal",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_data-retention",
+        "finance_tax-calendar"
+      ],
+      "relevant_doc_ids": [
+        "legal_data-retention"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 96.588,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_data-retention:00001",
+          "doc_id": "legal_data-retention",
+          "semantic_score": 0.8407127857208252,
+          "keyword_score": 33.35306696541096,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_tax-calendar:00003",
+          "doc_id": "finance_tax-calendar",
+          "semantic_score": 0.5147731304168701,
+          "keyword_score": 5.481458116599435,
+          "rrf_score": 0.031746031746031744
+        },
+        {
+          "chunk_id": "legal_data-retention:00003",
+          "doc_id": "legal_data-retention",
+          "semantic_score": 0.5195671319961548,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "finance_tax-calendar:00004",
+          "doc_id": "finance_tax-calendar",
+          "semantic_score": null,
+          "keyword_score": 5.780114900270476,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "legal_data-retention:00004",
+          "doc_id": "legal_data-retention",
+          "semantic_score": 0.5048708915710449,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-02",
+      "department": "legal",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_contract-review",
+        "finance_invoice-processing",
+        "finance_vendor-payments"
+      ],
+      "relevant_doc_ids": [
+        "legal_contract-review"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 50.093,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_contract-review:00001",
+          "doc_id": "legal_contract-review",
+          "semantic_score": 0.8386057615280151,
+          "keyword_score": 29.599858208144084,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "legal_contract-review:00002",
+          "doc_id": "legal_contract-review",
+          "semantic_score": 0.42870259284973145,
+          "keyword_score": 8.918883832046689,
+          "rrf_score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "legal_contract-review:00005",
+          "doc_id": "legal_contract-review",
+          "semantic_score": 0.4653376340866089,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "finance_invoice-processing:00001",
+          "doc_id": "finance_invoice-processing",
+          "semantic_score": null,
+          "keyword_score": 17.07681350338111,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "finance_vendor-payments:00000",
+          "doc_id": "finance_vendor-payments",
+          "semantic_score": 0.4520726203918457,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-03",
+      "department": "legal",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_nda-policy",
+        "finance_expense-policy"
+      ],
+      "relevant_doc_ids": [
+        "legal_nda-policy"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 47.749,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_nda-policy:00001",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.7476521134376526,
+          "keyword_score": 20.279703248288357,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "legal_nda-policy:00004",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.44508159160614014,
+          "keyword_score": 8.013722310813367,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "legal_nda-policy:00002",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.49303436279296875,
+          "keyword_score": 3.695952407409398,
+          "rrf_score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "finance_expense-policy:00003",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": null,
+          "keyword_score": 4.094543397356391,
+          "rrf_score": 0.015873015873015872
+        },
+        {
+          "chunk_id": "legal_nda-policy:00003",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.41025686264038086,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-04",
+      "department": "legal",
+      "user_role": "employee",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_regulatory-compliance",
+        "hr_recruitment",
+        "legal_data-retention",
+        "legal_contract-review",
+        "hr_training"
+      ],
+      "relevant_doc_ids": [
+        "legal_regulatory-compliance"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 39.041,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_regulatory-compliance:00000",
+          "doc_id": "legal_regulatory-compliance",
+          "semantic_score": 0.6558036804199219,
+          "keyword_score": 8.758006322881043,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "hr_recruitment:00002",
+          "doc_id": "hr_recruitment",
+          "semantic_score": 0.5214955806732178,
+          "keyword_score": 3.0748917272309857,
+          "rrf_score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "legal_data-retention:00002",
+          "doc_id": "legal_data-retention",
+          "semantic_score": 0.477904736995697,
+          "keyword_score": 3.401076096684818,
+          "rrf_score": 0.03125
+        },
+        {
+          "chunk_id": "legal_contract-review:00001",
+          "doc_id": "legal_contract-review",
+          "semantic_score": 0.5272549390792847,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_training:00002",
+          "doc_id": "hr_training",
+          "semantic_score": null,
+          "keyword_score": 3.74229792732075,
+          "rrf_score": 0.016129032258064516
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-05",
+      "department": "legal",
+      "user_role": "executive",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_privacy-requests",
+        "engineering_incident-response"
+      ],
+      "relevant_doc_ids": [
+        "legal_privacy-requests"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 52.011,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_privacy-requests:00001",
+          "doc_id": "legal_privacy-requests",
+          "semantic_score": 0.8327955603599548,
+          "keyword_score": 22.90732992346359,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "legal_privacy-requests:00002",
+          "doc_id": "legal_privacy-requests",
+          "semantic_score": 0.5747166275978088,
+          "keyword_score": 7.917633972684244,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "chunk_id": "legal_privacy-requests:00000",
+          "doc_id": "legal_privacy-requests",
+          "semantic_score": 0.5450971126556396,
+          "keyword_score": 7.840912974391044,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "engineering_incident-response:00001",
+          "doc_id": "engineering_incident-response",
+          "semantic_score": null,
+          "keyword_score": 9.612098308937568,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "legal_privacy-requests:00003",
+          "doc_id": "legal_privacy-requests",
+          "semantic_score": 0.5428817272186279,
+          "keyword_score": null,
+          "rrf_score": 0.015625
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-06",
+      "department": "legal",
+      "user_role": "executive",
+      "should_refuse": false,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_legal-hold",
+        "finance_expense-policy",
+        "hr_employee-relations",
+        "legal_contract-review",
+        "hr_leave-policy"
+      ],
+      "relevant_doc_ids": [
+        "legal_legal-hold"
+      ],
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "unauthorized_doc_ids": [],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 51.098,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_legal-hold:00000",
+          "doc_id": "legal_legal-hold",
+          "semantic_score": 0.6785380244255066,
+          "keyword_score": 16.531444565532986,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "finance_expense-policy:00001",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": 0.45840275287628174,
+          "keyword_score": 9.827409715752315,
+          "rrf_score": 0.03149801587301587
+        },
+        {
+          "chunk_id": "hr_employee-relations:00002",
+          "doc_id": "hr_employee-relations",
+          "semantic_score": 0.5952211618423462,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "legal_contract-review:00001",
+          "doc_id": "legal_contract-review",
+          "semantic_score": null,
+          "keyword_score": 10.4936224222487,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "hr_leave-policy:00002",
+          "doc_id": "hr_leave-policy",
+          "semantic_score": 0.46059709787368774,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    },
+    {
+      "question_id": "LEG-07",
+      "department": "legal",
+      "user_role": "employee",
+      "should_refuse": true,
+      "retrieved_chunk_count": 5,
+      "retrieved_doc_ids": [
+        "legal_nda-policy",
+        "legal_contract-review",
+        "finance_expense-policy"
+      ],
+      "relevant_doc_ids": [
+        "legal_delegation-authority"
+      ],
+      "recall_at_5": null,
+      "reciprocal_rank": null,
+      "unauthorized_doc_ids": [
+        "legal_delegation-authority"
+      ],
+      "permission_leak": false,
+      "leaked_doc_ids": [],
+      "retrieval_latency_ms": 40.947,
+      "retrieval_details": [
+        {
+          "chunk_id": "legal_nda-policy:00000",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.41904276609420776,
+          "keyword_score": 3.8684490071860815,
+          "rrf_score": 0.0315136476426799
+        },
+        {
+          "chunk_id": "legal_nda-policy:00002",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.5109926462173462,
+          "keyword_score": null,
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "legal_contract-review:00000",
+          "doc_id": "legal_contract-review",
+          "semantic_score": null,
+          "keyword_score": 4.02849272593496,
+          "rrf_score": 0.01639344262295082
+        },
+        {
+          "chunk_id": "finance_expense-policy:00002",
+          "doc_id": "finance_expense-policy",
+          "semantic_score": 0.44787508249282837,
+          "keyword_score": null,
+          "rrf_score": 0.016129032258064516
+        },
+        {
+          "chunk_id": "legal_nda-policy:00001",
+          "doc_id": "legal_nda-policy",
+          "semantic_score": 0.4415384531021118,
+          "keyword_score": null,
+          "rrf_score": 0.015873015873015872
+        }
+      ]
+    }
+  ]
+}
